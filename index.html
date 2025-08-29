@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介ページ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <header class="bg-blue-600 text-white py-6">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl font-bold">レミィログ</h1>
+            <p class="text-lg mt-2">ブロガー?</p>
+        </div>
+    </header>
+
+    <section class="container mx-auto py-10">
+        <div class="max-w-2xl mx-auto bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-2xl font-semibold mb-4">自己紹介</h2>
+            <p class="text-gray-700 mb-4">
+                自己紹介文
+            </p>
+            <h2 class="text-2xl font-semibold mb-4">スキル</h2>
+            <ul class="list-disc list-inside text-gray-700 mb-4">
+                <li>HTML, CSS, JavaScript</li>
+                <li>React, Tailwind CSS</li>
+                <li>バックエンド: Node.js, Express</li>
+                <li>データベース: MySQL, MongoDB</li>
+            </ul>
+            <h2 class="text-2xl font-semibold mb-4">連絡先</h2>
+            <p class="text-gray-700">
+                メール: info@example.com<br>
+                Twitter: <a href="https://twitter.com/remy_log" class="text-blue-600 hover:underline">@remy_log</a>
+            </p>
+            <button onclick="showGreeting()" class="mt-6 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+                挨拶を表示
+            </button>
+            <p id="greeting" class="text-gray-700 mt-4 hidden">ようこそ！私のページに訪れてくれてありがとう！</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white text-center py-4">
+        <p>&copy; 2025 レミィログ. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showGreeting() {
+            const greeting = document.getElementById('greeting');
+            greeting.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
